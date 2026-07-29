@@ -1,0 +1,81 @@
+.btn {
+  @include transition();
+  border-radius: initial;
+  border: 2px solid $black;
+  background-color: transparent;
+  color: 	$black;
+  position: relative;
+  font-size: 14px;
+  @media screen and (min-width: $screen-sm-min) {
+    font-size: 1.8rem;
+  }
+  &:hover {
+    background-color: $black;
+    color: $white;
+  }
+}
+
+.btn-primary{
+  border-radius: initial;
+  font-family: 'Montserrat',sans-serif;
+  color: #333;
+  font-weight: 600;
+  letter-spacing:   0.03em;
+}
+
+.iconmelon, .im{
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  padding: 0;
+  @include transition();
+  // will-change: fill;
+  &:after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  &:hover{
+    filter:url(#inset-shadow);
+  }
+  &:active{
+     filter:url(#inset-shadow);
+     background-color: transparent;
+     box-shadow: 0 0 0 transparent;
+  }
+}
+
+.twitter{
+  fill: #28AAE2;
+  &:hover{
+    fill: darken(#28AAE2, 10%);
+  }
+}
+.facebook{
+  fill:#35679A;
+  &:hover{
+    fill: darken(#35679A, 10%);
+  }
+}
+.pinterest{
+  fill:#CD3434;
+  &:hover{
+    fill: darken(#CD3434, 10%);
+  }
+}
+.instagram{
+  fill:#35679A;
+  &:hover{
+    fill: darken(#35679A, 10%);
+  }
+}
+.google-plus{
+  fill:#C31718;
+  &:hover{
+    fill: darken(#C31718, 10%);
+  }
+}

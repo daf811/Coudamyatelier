@@ -1,0 +1,25 @@
+footer{
+  .main_nav{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    z-index: 11;
+    .menu_trigger{
+      display: block;
+      text-align: center;
+      margin: 20px 60px;
+      border-radius: 0;
+      @media screen and (min-width: $screen-md-min) {
+  			margin: 20px auto;
+  		}
+      padding-bottom: 5px;
+      text-transform: capitalize;
+      border-bottom: 1px solid ;
+      &:hover, &:focus{
+        text-decoration: none;
+      }
+    }
+  }
+}

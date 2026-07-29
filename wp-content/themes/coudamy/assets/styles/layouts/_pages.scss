@@ -1,0 +1,184 @@
+.grid {
+    .item {
+        @include transition();
+        background-color: $white;
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        &.loading {
+            .img-container {
+                flex-shrink: 1;
+            }
+            figcaption {
+                flex-grow: 1;
+                height: 100vh;
+            }
+        }
+        &:nth-child(2n+1) {
+            .img-container {
+                order: 2;
+            }
+            figcaption {
+                order: 1;
+            }
+        }
+        .cover-link {
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            display: block;
+        }
+        figure {
+            position: relative;
+            @media screen and (min-width: $screen-md-min) {
+                display: flex;
+                flex-wrap: wrap;
+            }
+            height: 100%;
+            img {
+                backface-visibility: hidden;
+                position: relative;
+                @include transition(transform, 2s);
+                transform-origin: center center;
+                transform: translateY(0);
+            }
+        }
+        .img-container {
+            overflow: hidden;
+            position: relative;
+            display: block;
+            flex-basis: 50%;
+            @media screen and (min-width: $screen-md-min) {
+                .img-container {
+                    flex: 0 1 auto;
+                }
+            }
+            @media screen and (min-width: $screen-lg-min) {
+                flex-basis: auto;
+            }
+            &:after {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: rgba($black, 0.2);
+            }
+        }
+        figcaption {
+            flex-basis: 50%;
+        }
+        .caption,
+        figcaption {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: center;
+            background-color: $white;
+            padding: 2em;
+            flex: 1;
+            text-align: center;
+            position:   relative;
+            @media screen and (min-width: $screen-md-min) {}
+            h2,
+            .infos {
+                @include transition(all, 0.8s);
+                color: $black;
+            }
+            h2 {
+                font-family: $font-headings;
+                margin: 0;
+                text-transform: uppercase;
+            }
+            .infos {
+                font-family: $font-secondary;
+                text-transform: uppercase;
+                margin-top: 15px;
+                padding-top: 15px;
+                border-top: 2px solid $black;
+                flex-direction: row;
+                font-size: 12px;
+            }
+            time,
+            .byline {
+                display: none;
+            }
+        }
+        .caption {
+            min-height: 250px;
+        }
+        &.tiny {
+            // @media screen and (min-width: $screen-sm-min) {
+            //     .img-container {
+            //         flex: 0 1 auto;
+            //     }
+            // }
+        }
+        &.medium,
+        &.portrait {
+            // @media screen and (min-width: $screen-sm-min) {
+            //     .img-container {
+            //         flex: 0 1 auto;
+            //     }
+            // }
+        }
+        &.landscape {
+            // @media screen and (min-width: $screen-sm-min) {
+            //     .img-container {
+            //         flex: 0 1 auto;
+            //     }
+            // }
+        }
+        &:hover {
+            @media screen and (min-width: $screen-sm-min) {
+                img {
+                    transform: scale(1.5);
+                }
+                .caption,
+                figcaption {
+                    // background-color: $black;
+
+                }
+                h2,
+                .infos {
+                    // color: $white;
+                }
+                .infos {
+                    // border-color: $white;
+                }
+            }
+        }
+        &.item_dark {
+            .caption,
+            figcaption {
+                background-color: $black;
+            }
+            h2,
+            .infos {
+                color: $white;
+            }
+            .infos {
+                border-color: $white;
+            }
+            &:hover {
+                figcaption {
+                    background-color: $white;
+                }
+                h2,
+                .infos {
+                    color: $black;
+                }
+                .infos {
+                    border-color: $black;
+                }
+            }
+        }
+    }
+}
+
+.page-header {
+    margin: 65px 0 20px;
+}

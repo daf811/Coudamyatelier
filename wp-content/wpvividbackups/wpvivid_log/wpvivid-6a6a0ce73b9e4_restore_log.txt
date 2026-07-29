@@ -1,0 +1,33 @@
+[2026-07-29 16:23:36][notice]Start restoring themes.
+[2026-07-29 16:23:36][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_all.part001.zip
+[2026-07-29 16:23:36][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_all.part001.zip succeeded.
+[2026-07-29 16:23:36][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_themes.zip index:0
+[2026-07-29 16:23:37][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_themes.zip index:0 finished.
+[2026-07-29 16:23:37][notice]End restore themes.
+[2026-07-29 16:23:40][notice]Start restoring plugin.
+[2026-07-29 16:23:40][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_all.part001.zip
+[2026-07-29 16:23:41][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_all.part001.zip succeeded.
+[2026-07-29 16:23:41][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:0
+[2026-07-29 16:23:46][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:0 finished.
+[2026-07-29 16:23:46][notice]End restore plugin.
+[2026-07-29 16:23:49][notice]Start restoring plugin.
+[2026-07-29 16:23:49][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:1000
+[2026-07-29 16:23:58][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:1000 finished.
+[2026-07-29 16:23:58][notice]End restore plugin.
+[2026-07-29 16:24:01][notice]Start restoring plugin.
+[2026-07-29 16:24:01][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:2000
+[2026-07-29 16:24:12][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:2000 finished.
+[2026-07-29 16:24:12][notice]End restore plugin.
+[2026-07-29 16:24:15][notice]Start restoring plugin.
+[2026-07-29 16:24:15][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:3000
+[2026-07-29 16:24:19][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:3000 finished.
+[2026-07-29 16:24:19][notice]End restore plugin.
+[2026-07-29 16:24:23][notice]Start restoring plugin.
+[2026-07-29 16:24:23][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:4000
+[2026-07-29 16:24:30][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:4000 finished.
+[2026-07-29 16:24:30][notice]End restore plugin.
+[2026-07-29 16:24:34][notice]Start restoring plugin.
+[2026-07-29 16:24:34][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:5000
+[2026-07-29 16:24:41][notice]Extracting file:coudamyarchitectures.com_wpvivid-f9d01acfdbbd2_2026-07-29-15-28_backup_plugin.zip index:5000 finished.
+[2026-07-29 16:24:41][notice]End restore plugin.
+[2026-07-29 16:24:46][notice]Deleting temp files.

@@ -1,0 +1,53 @@
+@mixin font-face($font-family, $file-path, $font-weight, $font-style) {
+  @font-face {
+    font-family: $font-family;
+      src: url('#{$file-path}.eot');
+      src: url('#{$file-path}.eot?#iefix') format('embedded-opentype'),
+           url('#{$file-path}.woff') format('woff'),
+           url('#{$file-path}.ttf') format('truetype'),
+           url('#{$file-path}.svg##{$font-family}') format('svg');
+    font-weight: $font-weight;
+    font-style: $font-style;
+  }
+  // Chrome for Windows rendering fix: http://www.adtrak.co.uk/blog/font-face-chrome-rendering/
+  @media screen and (-webkit-min-device-pixel-ratio: 0) {
+    @font-face {
+      font-family: $font-family;
+        src: url('#{$file-path}.svg##{$font-family}') format('svg');
+    }
+  }
+}
+
+@mixin rectangle($width, $height) {
+  width: $width;
+  height: $height;
+}
+@mixin square($size) {
+  width: $size;
+  height: $size;
+}
+
+@mixin apple-fullscreen-fix() {
+  $screens: (
+    "320": "480",
+    "375":"627",
+    "768": "1024"
+  );
+
+  @each $width, $height in $screens {
+    @media all and (device-width: #{$width}px) and (orientation:portrait) {
+      height: #{$height}px;
+    }
+  }
+}
+
+@function link-total($link-underline-width, $link-underline-offset){
+  @return $link-underline-width + $link-underline-offset
+}
+
+$breaking-underlines: true ;
+
+@mixin underline($link-color, $link-underline-offset, $link-total) {
+  background-image: linear-gradient(to top, transparent, transparent $link-underline-offset , $link-color $link-underline-offset , $link-color link-total($link-underline-width, $link-underline-offset), transparent link-total($link-underline-width, $link-underline-offset));
+}
+

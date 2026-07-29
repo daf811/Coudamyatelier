@@ -1,0 +1,40 @@
+.search-form {
+  display: flex;
+  justify-content: center;
+  .form-control {
+    border-radius: initial;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 50px;
+    height: 71px;
+    border: none;
+    padding: 10px 0;
+    background-color: transparent;
+    &::-webkit-input-placeholder {
+      @include transition();
+      color: $black;
+    }
+    &:focus {
+      &::-webkit-input-placeholder {
+        color: rgba($black, 0.5);
+      }
+      box-shadow: none;
+    }
+  }
+}
+.banner {
+  .search-form {
+    .form-control {
+      border-bottom: 2px solid $black;
+      &::-webkit-input-placeholder {
+
+      }
+      &:focus {
+        &::-webkit-input-placeholder {
+          color: rgba($white, 0.5);
+        }
+        box-shadow: none;
+      }
+    }
+  }
+}
