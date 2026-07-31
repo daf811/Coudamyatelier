@@ -12,23 +12,36 @@
 
 <header class="site-header">
 
+    
+
+   <nav class="site-header__nav">
     <div class="site-header__left">
-        <a href="<?php echo home_url(); ?>">
-            Atelier
+        <a href="<?php echo home_url('/'); ?>">
+            <img
+            src="<?php echo get_template_directory_uri(); ?>/assets/images/logo-left.jpeg"
+            alt="Atelier">
         </a>
     </div>
+    <button class="site-header__burger" type="button" aria-label="Ouvrir le menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+       <div class="site-header__links">
+    <a class="nav-link" href="#">Work</a>
+    <a class="nav-link" href="#">Manifesto</a>
+    <a class="nav-link" href="#">Contact</a
+        </div>
+    <div class="site-header__right">
+        <a href="#">
+            <img
+            src="<?php echo get_template_directory_uri(); ?>/assets/images/logo-right.png"
+            alt="Strange Rituals">
+        </a>
 
-    <nav class="site-header__nav">
+    </div>
 
-        <a href="#">Work</a>
-        <a href="#">Manifesto</a>
-        <a href="#">Contact</a>
 
     </nav>
-  <div class="site-header__right">
-
- <a href="#">
-            Strange<br>
-            Rituals
-    </a>
+  
 </header>
