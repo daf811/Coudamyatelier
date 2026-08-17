@@ -219,7 +219,7 @@ $clip-card: polygon( 12% 0, 88% 0, 100% 18%, 100% 82%, 88% 100%, 12% 100%, 0 82%
     }
 }
 
-// Placement desktop : mosaïque étalée horizontalement comme la maquette
+// Placement desktop : mosaïque étalée horizontalement 
 .project-card--1 {
     grid-column: 5 / span 2;
     grid-row: 1;
@@ -414,3 +414,19 @@ $clip-card: polygon( 12% 0, 88% 0, 100% 18%, 100% 82%, 88% 100%, 12% 100%, 0 82%
         grid-column: 2 / span 2;
     }
 }
+
+//animation
+/*.project-card {
+    opacity: 0;
+    transform: translate( var(--start-x, 0), var(--start-y, 0) ) rotate(var(--start-rotate, 0deg)) scale(0.85);
+    transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease;
+    transition-delay: var(--delay, 0ms);
+    will-change: transform, opacity;
+}
+
+.home-projects.is-loaded {
+    .project-card {
+        opacity: 1;
+        transform: translate(0, 0) rotate(0deg) scale(1);
+    }
+};*/
