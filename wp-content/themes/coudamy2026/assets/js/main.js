@@ -17,8 +17,8 @@ if (burger && menu) {
         menu.classList.toggle('is-open');
     });
 }
-
-document.addEventListener('DOMContentLoaded', () => {
+//anim 1
+/*document.addEventListener('DOMContentLoaded', () => {
     const mosaic = document.querySelector('.home-projects');
     const cards = document.querySelectorAll('.project-card');
 
@@ -36,6 +36,58 @@ document.addEventListener('DOMContentLoaded', () => {
     requestAnimationFrame(() => {
         requestAnimationFrame(() => {
             mosaic.classList.add('is-loaded');
+        });
+    });
+});*/
+
+//anim2
+window.addEventListener('load', () => {
+    const cards = document.querySelectorAll('.project-card');
+
+    cards.forEach((card) => {
+        const rect = card.getBoundingClientRect();
+
+        const randomX =
+            Math.random() * (window.innerWidth - rect.width);
+
+        const randomY =
+            120 + Math.random() * Math.max(
+                100,
+                window.innerHeight - rect.height - 160
+            );
+
+        const translateX = randomX - rect.left;
+        const translateY = randomY - rect.top;
+
+        const rotation = (Math.random() - 0.5) * 100;
+        const scale = 0.8 + Math.random() * 0.35;
+
+        const animation = card.animate(
+            [
+                {
+                    transform: `
+                        translate(${translateX}px, ${translateY}px)
+                        rotate(${rotation}deg)
+                        scale(${scale})
+                    `,
+                    opacity: 1
+                },
+                {
+                    transform: 'translate(0, 0) rotate(0deg) scale(1)',
+                    opacity: 1
+                }
+            ],
+            {
+                duration: 1400,
+                delay: Math.random() * 250,
+                easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                fill: 'both'
+            }
+        );
+
+        animation.addEventListener('finish', () => {
+            card.style.transform = 'translate(0, 0) rotate(0deg) scale(1)';
+            card.style.opacity = '1';
         });
     });
 });
