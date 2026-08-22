@@ -62,404 +62,420 @@ body {
     right: 0;
     display: flex;
     align-items: center;
-    //width: 100%;
     justify-content: space-between;
     padding: 8px 40px;
-    //box-sizing: border-box;
     background: #fff;
     z-index: 1000;
 }
 
-.site-header__nav {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    align-items: center;
-    width: 100%;
-}
+//partie header déclarée sur le menu wp qui peut être customisé dans le menu du site
 
-.site-header__links {
-    justify-self: end;
+.site-header__menu {
     display: flex;
-    gap: 40px;
-    margin-left: auto;
-    margin-right: 100px;
-}
-
-.site-header__right {
-    text-align: left;
-}
-
-.site-header a {
-    color: black;
-    text-decoration: none;
-    font-family: Caudex, sans-serif;
-    font-size: 25px;
-}
-
-.site-header__left img {
-    height: 72px; /* à ajuster */
-    width: auto;
-    // display: block;
-    //transform: translateY(-20px);
-}
-
-.site-header__right img {
-    height: 52px; /* à ajuster */
-    width: auto;
-    margin-left: 5px;
-    // display: block;
-    // transform: translateY(-12px);
-}
-
-.site-header__right a {
-    display: inline-block;
-    transition: transform 0.25s ease;
-    transform-origin: center;
-}
-
-    .site-header__right a:hover {
-        transform: scale(1.08);
-    }
-
-.nav-link {
-    display: inline-block;
-    transition: transform 0.25s ease;
-}
-
-    .nav-link:hover {
-        transform: scale(1.08);
-    }
-
-.site-header__burger {
-    display: none;
-    width: 32px;
+    align-items: center;
+    gap: 28px;
+    margin: 0;
     padding: 0;
-    border: 0;
-    background: none;
-    cursor: pointer;
+    list-style: none;
+
+
+    li {
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        display: inline-block;
+        color: black;
+        text-decoration: none;
+        transition: transform 0.25s ease;
+
+        &:hover {
+            transform: scale(1.08);
+        }
+    }
 }
 
-    .site-header__burger span {
-        display: block;
-        width: 100%;
-        height: 2px;
-        margin: 6px 0;
-        background: black;
-        transition: transform 0.25s ease, opacity 0.25s ease;
-    }
 
-@media (max-width: 768px) {
     .site-header__nav {
-        display: flex;
+        display: grid;
+        grid-template-columns: auto 1fr auto;
         align-items: center;
-        justify-content: space-between;
-        flex-wrap: wrap;
-    }
-
-    .site-header__burger {
-        display: block;
-        order: 3;
-    }
-
-    .site-header__left {
-        order: 1;
-    }
-
-    .site-header__right {
-        order: 2;
-        margin-left: auto;
-        margin-right: 24px;
+        width: 100%;
     }
 
     .site-header__links {
-        display: none;
-        order: 4;
-        width: 100%;
-        margin: 24px 0 0;
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
+        justify-self: end;
+        display: flex;
+        gap: 40px;
+        margin-left: auto;
+        margin-right: 100px;
     }
 
-        .site-header__links.is-open {
-            display: flex;
-        }
-
-    .site-header__left img,
-    .site-header__right img {
-        transform: none;
-    }
 
     .site-header__right {
-        width: 100%;
-        display: flex;
-        justify-content: center;
-        margin-top: 20px;
+        text-align: left;
     }
 
-        .site-header__right a {
+    .site-header a {
+        color: black;
+        text-decoration: none;
+        font-family: Caudex, sans-serif;
+        font-size: 25px;
+        // transition: transform 0.25s ease;
+    }
+
+    //image coudamy atelier qui renvoie à la home
+
+    .site-header__left img {
+        height: 72px; /* à ajuster */
+        width: auto;
+        // display: block;
+        //transform: translateY(-20px);
+    }
+
+    //strange rituel
+    .site-header__right img {
+        height: 52px; /* à ajuster */
+        width: auto;
+        margin-left: 5px;
+    }
+
+    .site-header__right a {
+        display: inline-block;
+        transition: transform 0.25s ease;
+        transform-origin: center;
+    }
+
+        .site-header__right a:hover {
+            transform: scale(1.08);
+        }
+    // responsive menu
+    .site-header__burger {
+        display: none;
+        width: 32px;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+    }
+
+        .site-header__burger span {
+            display: block;
+            width: 100%;
+            height: 2px;
+            margin: 6px 0;
+            background: black;
+            transition: transform 0.25s ease, opacity 0.25s ease;
+        }
+
+    @media (max-width: 768px) {
+        .site-header__nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .site-header__burger {
+            display: block;
+            order: 3;
+        }
+
+        .site-header__left {
+            order: 1;
+        }
+
+        .site-header__right {
+            order: 2;
+            margin-left: auto;
+            margin-right: 24px;
+        }
+
+        .site-header__links {
+            display: none;
+            order: 4;
+            width: 100%;
+            margin: 24px 0 0;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+            .site-header__links.is-open {
+                display: flex;
+            }
+
+        .site-header__left img,
+        .site-header__right img {
+            transform: none;
+        }
+
+        .site-header__right {
+            width: 100%;
             display: flex;
             justify-content: center;
+            margin-top: 20px;
         }
 
-    .site-header__burger.is-open span:nth-child(1) {
-        transform: translateY(8px) rotate(45deg);
+            .site-header__right a {
+                display: flex;
+                justify-content: center;
+            }
+
+        .site-header__burger.is-open span:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+
+        .site-header__burger.is-open span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .site-header__burger.is-open span:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+    }
+    //mosaique grid
+
+    $card-width-desktop: 100px;
+    $card-height-desktop: 70px;
+    $card-width-tablet: 78px;
+    $card-height-tablet: 52px;
+    $card-width-mobile: 68px;
+    $card-height-mobile: 45px;
+
+    $gap-desktop: 10px;
+    $gap-tablet: 9px;
+    $gap-mobile: 7px;
+
+    $clip-card: polygon( 12% 0, 88% 0, 100% 18%, 100% 82%, 88% 100%, 12% 100%, 0 82%, 0 18% );
+
+    @mixin mosaic-grid($card-width, $card-height, $gap, $columns) {
+        $half-column: calc(($card-width - $gap) / 2);
+
+        grid-template-columns: repeat($columns, $half-column);
+        grid-auto-rows: $card-height;
+        gap: $gap;
     }
 
-    .site-header__burger.is-open span:nth-child(2) {
-        opacity: 0;
+    .home-projects {
+        @include mosaic-grid( $card-width-desktop, $card-height-desktop, $gap-desktop, 18 );
+        display: grid;
+        justify-content: center;
+        width: 100%;
+        padding: 140px 12px 60px;
     }
 
-    .site-header__burger.is-open span:nth-child(3) {
-        transform: translateY(-8px) rotate(-45deg);
-    }
-}
-
-//mosaique grid
-
-$card-width-desktop: 100px;
-$card-height-desktop: 70px;
-$card-width-tablet: 78px;
-$card-height-tablet: 52px;
-$card-width-mobile: 68px;
-$card-height-mobile: 45px;
-
-$gap-desktop: 10px;
-$gap-tablet: 9px;
-$gap-mobile: 7px;
-
-$clip-card: polygon( 12% 0, 88% 0, 100% 18%, 100% 82%, 88% 100%, 12% 100%, 0 82%, 0 18% );
-
-@mixin mosaic-grid($card-width, $card-height, $gap, $columns) {
-    $half-column: calc(($card-width - $gap) / 2);
-
-    grid-template-columns: repeat($columns, $half-column);
-    grid-auto-rows: $card-height;
-    gap: $gap;
-}
-
-.home-projects {
-    @include mosaic-grid( $card-width-desktop, $card-height-desktop, $gap-desktop, 18 );
-    display: grid;
-    justify-content: center;
-    width: 100%;
-    padding: 140px 12px 60px;
-}
-
-.project-card {
-    position: static;
-    grid-column: span 2;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-    clip-path: $clip-card;
-
-    img {
-        display: block;
+    .project-card {
+        position: static;
+        grid-column: span 2;
         width: 100%;
         height: 100%;
-        object-fit: cover;
-    }
-}
+        overflow: hidden;
+        clip-path: $clip-card;
 
-// Placement desktop : mosaïque étalée horizontalement 
-.project-card--1 {
-    grid-column: 5 / span 2;
-    grid-row: 1;
-}
-
-.project-card--2 {
-    grid-column: 5 / span 2;
-    grid-row: 2;
-}
-
-.project-card--3 {
-    grid-column: 5 / span 2;
-    grid-row: 3;
-}
-
-.project-card--4 {
-    grid-column: 7 / span 2;
-    grid-row: 3;
-}
-
-.project-card--5 {
-    grid-column: 12 / span 2;
-    grid-row: 3;
-}
-
-.project-card--6 {
-    grid-column: 3 / span 2;
-    grid-row: 4;
-}
-
-.project-card--7 {
-    grid-column: 5 / span 2;
-    grid-row: 4;
-}
-
-.project-card--8 {
-    grid-column: 7 / span 2;
-    grid-row: 4;
-}
-
-.project-card--9 {
-    grid-column: 9 / span 2;
-    grid-row: 4;
-}
-
-.project-card--10 {
-    grid-column: 11 / span 2;
-    grid-row: 4;
-}
-
-.project-card--11 {
-    grid-column: 13 / span 2;
-    grid-row: 4;
-}
-
-.project-card--12 {
-    grid-column: 15 / span 2;
-    grid-row: 4;
-}
-
-.project-card--13 {
-    grid-column: 1 / span 2;
-    grid-row: 5;
-}
-
-.project-card--14 {
-    grid-column: 3 / span 2;
-    grid-row: 5;
-}
-
-.project-card--15 {
-    grid-column: 5 / span 2;
-    grid-row: 5;
-}
-
-.project-card--16 {
-    grid-column: 7 / span 2;
-    grid-row: 5;
-}
-
-.project-card--17 {
-    grid-column: 9 / span 2;
-    grid-row: 5;
-}
-
-.project-card--18 {
-    grid-column: 11 / span 2;
-    grid-row: 5;
-}
-
-.project-card--19 {
-    grid-column: 13 / span 2;
-    grid-row: 5;
-}
-
-.project-card--20 {
-    grid-column: 1 / span 2;
-    grid-row: 6;
-}
-
-.project-card--21 {
-    grid-column: 3 / span 2;
-    grid-row: 6;
-}
-
-.project-card--22 {
-    grid-column: 5 / span 2;
-    grid-row: 6;
-}
-
-.project-card--23 {
-    grid-column: 9 / span 2;
-    grid-row: 6;
-}
-
-.project-card--24 {
-    grid-column: 11 / span 2;
-    grid-row: 6;
-}
-
-.project-card--25 {
-    grid-column: 5 / span 2;
-    grid-row: 7;
-}
-
-// Tablette
-@media (max-width: 980px) {
-    .home-projects {
-        @include mosaic-grid( $card-width-tablet, $card-height-tablet, $gap-tablet, 14 );
-        padding: 200px 14px 50px;
-    }
-
-    @for $i from 1 through 25 {
-        .project-card--#{$i} {
-            grid-column: span 2;
-            grid-row: auto;
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
     }
+    // Placement desktop : mosaïque étalée horizontalement
+    .project-card--1 {
+        grid-column: 5 / span 2;
+        grid-row: 1;
+    }
 
-    .project-card--1,
-    .project-card--8,
-    .project-card--15,
+    .project-card--2 {
+        grid-column: 5 / span 2;
+        grid-row: 2;
+    }
+
+    .project-card--3 {
+        grid-column: 5 / span 2;
+        grid-row: 3;
+    }
+
+    .project-card--4 {
+        grid-column: 7 / span 2;
+        grid-row: 3;
+    }
+
+    .project-card--5 {
+        grid-column: 12 / span 2;
+        grid-row: 3;
+    }
+
+    .project-card--6 {
+        grid-column: 3 / span 2;
+        grid-row: 4;
+    }
+
+    .project-card--7 {
+        grid-column: 5 / span 2;
+        grid-row: 4;
+    }
+
+    .project-card--8 {
+        grid-column: 7 / span 2;
+        grid-row: 4;
+    }
+
+    .project-card--9 {
+        grid-column: 9 / span 2;
+        grid-row: 4;
+    }
+
+    .project-card--10 {
+        grid-column: 11 / span 2;
+        grid-row: 4;
+    }
+
+    .project-card--11 {
+        grid-column: 13 / span 2;
+        grid-row: 4;
+    }
+
+    .project-card--12 {
+        grid-column: 15 / span 2;
+        grid-row: 4;
+    }
+
+    .project-card--13 {
+        grid-column: 1 / span 2;
+        grid-row: 5;
+    }
+
+    .project-card--14 {
+        grid-column: 3 / span 2;
+        grid-row: 5;
+    }
+
+    .project-card--15 {
+        grid-column: 5 / span 2;
+        grid-row: 5;
+    }
+
+    .project-card--16 {
+        grid-column: 7 / span 2;
+        grid-row: 5;
+    }
+
+    .project-card--17 {
+        grid-column: 9 / span 2;
+        grid-row: 5;
+    }
+
+    .project-card--18 {
+        grid-column: 11 / span 2;
+        grid-row: 5;
+    }
+
+    .project-card--19 {
+        grid-column: 13 / span 2;
+        grid-row: 5;
+    }
+
+    .project-card--20 {
+        grid-column: 1 / span 2;
+        grid-row: 6;
+    }
+
+    .project-card--21 {
+        grid-column: 3 / span 2;
+        grid-row: 6;
+    }
+
     .project-card--22 {
-        grid-column: 2 / span 2;
-    }
-}
-
-// Mobile
-@media (max-width: 620px) {
-    .home-projects {
-        @include mosaic-grid( $card-width-mobile, $card-height-mobile, $gap-mobile, 8 );
-        padding: 180px 8px 40px;
+        grid-column: 5 / span 2;
+        grid-row: 6;
     }
 
-    @for $i from 1 through 25 {
-        .project-card--#{$i} {
-            grid-column: span 2;
-            grid-row: auto;
+    .project-card--23 {
+        grid-column: 9 / span 2;
+        grid-row: 6;
+    }
+
+    .project-card--24 {
+        grid-column: 11 / span 2;
+        grid-row: 6;
+    }
+
+    .project-card--25 {
+        grid-column: 5 / span 2;
+        grid-row: 7;
+    }
+    // Tablette
+    @media (max-width: 980px) {
+        .home-projects {
+            @include mosaic-grid( $card-width-tablet, $card-height-tablet, $gap-tablet, 14 );
+            padding: 200px 14px 50px;
+        }
+
+        @for $i from 1 through 25 {
+            .project-card--#{$i} {
+                grid-column: span 2;
+                grid-row: auto;
+            }
+        }
+
+        .project-card--1,
+        .project-card--8,
+        .project-card--15,
+        .project-card--22 {
+            grid-column: 2 / span 2;
+        }
+    }
+    // Mobile
+    @media (max-width: 620px) {
+        .home-projects {
+            @include mosaic-grid( $card-width-mobile, $card-height-mobile, $gap-mobile, 8 );
+            padding: 180px 8px 40px;
+        }
+
+        @for $i from 1 through 25 {
+            .project-card--#{$i} {
+                grid-column: span 2;
+                grid-row: auto;
+            }
+        }
+
+        .project-card--1,
+        .project-card--7,
+        .project-card--13,
+        .project-card--19,
+        .project-card--25 {
+            grid-column: 2 / span 2;
         }
     }
 
-    .project-card--1,
-    .project-card--7,
-    .project-card--13,
-    .project-card--19,
-    .project-card--25 {
-        grid-column: 2 / span 2;
-    }
-}
+    // Très petits écrans
+    @media (max-width: 380px) {
+        .home-projects {
+            @include mosaic-grid( $card-width-mobile, $card-height-mobile, $gap-mobile, 6 );
+            padding-inline: 6px;
+        }
 
-// Très petits écrans
-@media (max-width: 380px) {
-    .home-projects {
-        @include mosaic-grid( $card-width-mobile, $card-height-mobile, $gap-mobile, 6 );
-        padding-inline: 6px;
-    }
+        @for $i from 1 through 25 {
+            .project-card--#{$i} {
+                grid-column: span 2;
+                grid-row: auto;
+            }
+        }
 
-    @for $i from 1 through 25 {
-        .project-card--#{$i} {
-            grid-column: span 2;
-            grid-row: auto;
+        .project-card--1,
+        .project-card--5,
+        .project-card--9,
+        .project-card--13,
+        .project-card--17,
+        .project-card--21,
+        .project-card--25 {
+            grid-column: 2 / span 2;
         }
     }
-
-    .project-card--1,
-    .project-card--5,
-    .project-card--9,
-    .project-card--13,
-    .project-card--17,
-    .project-card--21,
-    .project-card--25 {
-        grid-column: 2 / span 2;
-    }
-}
-
-//animation 1
-/*.project-card {
+    //animation 1
+    /*.project-card {
     opacity: 0;
     transform: translate( var(--start-x, 0), var(--start-y, 0) ) rotate(var(--start-rotate, 0deg)) scale(0.85);
     transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease;
@@ -474,14 +490,14 @@ $clip-card: polygon( 12% 0, 88% 0, 100% 18%, 100% 82%, 88% 100%, 12% 100%, 0 82%
     }
 };*/
 
-//animation 2
+    //animation 2
 
-.project-card {
-    opacity: 1;
-    transform-origin: center;
-    will-change: transform, opacity;
-}
+    .project-card {
+        opacity: 1;
+        transform-origin: center;
+        will-change: transform, opacity;
+    }
 
-body {
-    overflow-x: clip;
-}
+    body {
+        overflow-x: clip;
+    };

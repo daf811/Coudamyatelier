@@ -27,11 +27,19 @@
     <span></span>
     <span></span>
 </button>
-       <div class="site-header__links">
-    <a class="nav-link" href="#">Work</a>
-    <a class="nav-link" href="#">Manifesto</a>
-    <a class="nav-link" href="#">Contact</a
-        </div>
+   <div class="site-header__links">
+
+
+    <?php
+    wp_nav_menu([
+        'theme_location' => 'header-menu',
+        'container'      => false,
+        'menu_class'     => 'site-header__menu',
+        'fallback_cb'    => false,
+    ]);
+    ?>
+
+
     <div class="site-header__right">
         <a href="#">
             <img

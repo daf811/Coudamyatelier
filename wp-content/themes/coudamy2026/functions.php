@@ -11,9 +11,17 @@ function coudamy_2026_setup()
 
     register_nav_menus([
         'primary' => 'Navigation principale',
+        'header-menu' => __('Menu principal', 'coudamy2026'), 
     ]);
 }
 
+/*function coudamy_register_menus() {
+    register_nav_menus([
+        'header-menu' => __('Menu principal', 'coudamy2026'),
+    ]);
+}*/
+
+//add_action('after_setup_theme', 'coudamy_register_menus');
 add_action('after_setup_theme', 'coudamy_2026_setup');
 
 function coudamy_2026_enqueue_assets()
