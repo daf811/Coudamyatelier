@@ -130,13 +130,34 @@ body {
     .site-header__left img {
         height: 72px; /* à ajuster */
         width: auto;
-        // display: block;
-        //transform: translateY(-20px);
     }
 
     //strange rituel
-    .site-header__right img {
-        height: 52px; /* à ajuster */
+
+
+.site-header__right {
+    text-align: left;
+
+    a {
+        display: inline-block;
+        transition: transform 0.25s ease;
+        transform-origin: center;
+
+        &:hover {
+            transform: scale(1.08);
+        }
+    }
+
+    img {
+        display: block;
+        height: 52px;
+        width: auto;
+        margin-left: 5px;
+    }
+}
+
+/*.site-header__right img {
+        height: 52px; /* à ajuster 
         width: auto;
         margin-left: 5px;
     }
@@ -150,15 +171,18 @@ body {
         .site-header__right a:hover {
             transform: scale(1.08);
         }
-    // responsive menu
-    .site-header__burger {
-        display: none;
-        width: 32px;
-        padding: 0;
-        border: 0;
-        background: none;
-        cursor: pointer;
-    }
+*/
+
+
+// responsive menu
+.site-header__burger {
+    display: none;
+    width: 32px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
 
         .site-header__burger span {
             display: block;

@@ -15,14 +15,32 @@ function coudamy_2026_setup()
     ]);
 }
 
-/*function coudamy_register_menus() {
-    register_nav_menus([
-        'header-menu' => __('Menu principal', 'coudamy2026'),
-    ]);
-}*/
+function coudamy_customize_register($wp_customize) {
 
-//add_action('after_setup_theme', 'coudamy_register_menus');
-add_action('after_setup_theme', 'coudamy_2026_setup');
+    $wp_customize->add_section('header_images', [
+        'title'    => __('Images du header', 'coudamy2026'),
+        'priority' => 30,
+    ]);
+
+    $wp_customize->add_setting('img_header_right', [
+        'default'           => '',
+        'sanitize_callback' => 'esc_url_raw',
+    ]);
+
+    $wp_customize->add_control(
+        new WP_Customize_Image_Control(
+            $wp_customize,
+            'img_header_right',
+            [
+                'label'    => __('Image Strange Rituals', 'coudamy2026'),
+                'section'  => 'header_images',
+                'settings' => 'img_header_right',
+            ]
+        )
+    );
+}
+
+add_action('customize_register', 'coudamy_customize_register');
 
 function coudamy_2026_enqueue_assets()
 {

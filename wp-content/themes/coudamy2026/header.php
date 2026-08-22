@@ -41,14 +41,23 @@
 
 
     <div class="site-header__right">
-        <a href="#">
+
+    <a href="<?php echo esc_url(home_url('/strange-rituals/')); ?>">
+
+        <?php
+        $strange_image = get_theme_mod('img_header_right');
+        ?>
+
+        <?php if ($strange_image) : ?>
             <img
-            src="<?php echo get_template_directory_uri(); ?>/assets/images/logo-right.png"
-            alt="Strange Rituals">
-        </a>
+                src="<?php echo esc_url($strange_image); ?>"
+                alt="Strange Rituals"
+            >
+        <?php endif; ?>
 
-    </div>
+    </a>
 
+</div>
 
     </nav>
   
